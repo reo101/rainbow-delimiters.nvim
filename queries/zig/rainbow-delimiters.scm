@@ -6,6 +6,10 @@
    "(" @delimiter
    ")" @delimiter) @container
 
+(call_expression
+  "(" @delimiter
+  ")" @deilmiter) @container
+
 (if_statement
    "(" @delimiter
    ")" @delimiter) @container
