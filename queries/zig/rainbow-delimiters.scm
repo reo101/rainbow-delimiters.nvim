@@ -1,18 +1,18 @@
 (parameters
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (arguments
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (call_expression
   "(" @delimiter
   ")" @deilmiter) @container
 
 (if_statement
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (if_expression
   "(" @delimiter
@@ -23,8 +23,8 @@
   ")" @delimiter) @container
 
 (for_statement
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (for_expression
   "(" @delimiter
@@ -57,49 +57,51 @@
 ) @container
 
 (link_section
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (calling_convention
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (asm_expression
-   "(" @delimiter
-   ")" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (asm_input_item
-   "[" @delimiter
-   "]" @delimiter
-   "(" @delimiter
-   ")" @delimiter) @container
+  "[" @delimiter
+  "]" @delimiter
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (asm_output_item
-   "[" @delimiter
-   "]" @delimiter
-   "(" @delimiter
-   ")" @delimiter) @container
+  "[" @delimiter
+  "]" @delimiter
+  "(" @delimiter
+  ")" @delimiter) @container
 
 (switch_expression
-   "(" @delimiter
-   ")" @delimiter
-   "{" @delimiter
-   ((switch_case
-     "=>" @delimiter)
-   _)+
-   "}" @delimiter) @container
+  "(" @delimiter
+  ")" @delimiter
+  "{" @delimiter
+  (
+    (switch_case
+      "=>" @delimiter)
+    _
+  )+
+  "}" @delimiter) @container
 
 (array_type
-   "[" @delimiter
-   "]" @delimiter) @container
+  "[" @delimiter
+  "]" @delimiter) @container
 
 (slice_type
-   "[" @delimiter
-   "]" @delimiter) @container
+  "[" @delimiter
+  "]" @delimiter) @container
 
 (index_expression
-   "[" @delimiter
-   "]" @delimiter) @container
+  "[" @delimiter
+  "]" @delimiter) @container
 
 (pointer_type
   (
@@ -113,12 +115,12 @@
 ) @container
 
 (block
-   "{" @delimiter
-   "}" @delimiter) @container
+  "{" @delimiter
+  "}" @delimiter) @container
 
 (initializer_list
-   "{" @delimiter
-   "}" @delimiter) @container
+  "{" @delimiter
+  "}" @delimiter) @container
 
 (payload
   .  ;; Without the anchor the @delimiter will be matched three times
